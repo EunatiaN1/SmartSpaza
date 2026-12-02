@@ -134,23 +134,23 @@ The repository currently uses React, React DOM, Vite, TypeScript, Tailwind CSS, 
 
 Clone the repository:
 
-\`\`\`bash
+```bash
 git clone https://github.com/EunatiaN1/SmartSpaza.git
-\`\`\`
+```
 
 Move into the project directory:
 
-\`\`\`bash
+```bash
 cd SmartSpaza
-\`\`\`
+```
 
 Install dependencies:
 
-\`\`\`bash
+```bash
 npm install
-\`\`\`
+```
 
-Configure the required environment variables using the project's environment template or deployment instructions, then start the application using the development script defined in \`package.json\`.
+Configure the required environment variables using the project's environment template or deployment instructions, then start the application using the development script defined in [package.json](package.json).
 
 ## Development Priorities
 
@@ -177,7 +177,7 @@ Please keep food-safety safeguards in mind when contributing to expiry, discount
 
 ## License
 
-This project is licensed under the MIT License. See the \`LICENSE\` file for details.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 ---
 
